@@ -9,6 +9,21 @@ Canvallax is a small *(5.4kb minified, 2kb gzipped)* Javascript library with no 
 
 Canvallax is primarily meant to help with unifying positioning, scale and scroll effects for elements drawn on canvas, and some canvas knowledge will be needed for more advanced implementations like custom elements and animation.
 
+## Basic Usage
+
+Create a new Canvallax instance either by calling `new Canvallax` or `Canvallax`, either will work. First variable is an optional object containing options, the default values are shown below.
+
+```javascript
+
+  var myCanvallax = Canvallax(options),
+      img = Canvallax.Image('image.jpg');
+  
+  myCanvallax.add(img);
+  
+```
+
+[Available options](https://github.com/shshaw/Canvallax.js/wiki/Canvallax-Options) for customizing your Canvallax instance.
+
 ## Methods
 
 Each Canvallax instance has the following methods:
@@ -25,14 +40,10 @@ Each Canvallax instance has the following methods:
 ## Utilities
 
 - `Canvallax.extend(object,object,...)`: Merge properties of objects onto the first object. If only one object provided, the properties will be applied to `Canvallax`, much like `jQuery.extend`.
-- `Canvallax.createElement(properties)`: Create an element type that can be added to Canvallax. The object provided will be added to that element's prototype and inherited by each element of that type. Each element type created should have a `render` property with a function that will actually draw that element on the canvas.
+- `[Canvallax.createElement(properties)](https://github.com/shshaw/Canvallax.js/wiki/Canvallax.createElement())`: Create an element type that can be added to Canvallax. The object provided will be added to that element's prototype and inherited by each element of that type. Each element type created should have a `render` property with a function that will actually draw that element on the canvas.
 
-
-## More
-
-- [Canvallax Options](https://github.com/shshaw/Canvallax.js/wiki/Canvallax-Options)
-- [Canvallax Elements](https://github.com/shshaw/Canvallax.js/wiki/Canvallax-Elements)
-  - [Canvallax.Image](#)
-  - [Canvallax.Circle](#)
-  - [Canvallax.Rectangle](#)
-  - [Canvallax.Polygon](#) 
+## [Elements](https://github.com/shshaw/Canvallax.js/wiki/Canvallax-Elements)
+- [Canvallax.Image](https://github.com/shshaw/Canvallax.js/wiki/Canvallax.Image())
+- [Canvallax.Circle](https://github.com/shshaw/Canvallax.js/wiki/Canvallax.Circle())
+- [Canvallax.Rectangle](https://github.com/shshaw/Canvallax.js/wiki/Canvallax.Rectangle())
+- [Canvallax.Polygon](https://github.com/shshaw/Canvallax.js/wiki/Canvallax.Polygon()) 
