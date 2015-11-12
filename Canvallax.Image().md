@@ -1,8 +1,7 @@
-Draw an image from a URL or Node (`<img>` or `<canvas>` usually).
+Create a new Image element from a URL or Node (`<img>` or `<canvas>` usually) to be drawn on a Canvallax Instance.
 
 ## Special Properties
-
-In addition to the standard element properties, `Canvallax.Image` elements also utilize these properties shown with the default properties:
+In addition to the [standard element properties](https://github.com/shshaw/Canvallax.js/wiki/Canvallax-Elements), `Canvallax.Image` elements also utilize these properties, shown with the default properties: 
 
 ```js
 
