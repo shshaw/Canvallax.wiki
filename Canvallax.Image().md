@@ -1,6 +1,7 @@
 Draw an image from a URL or Node (`<img>` or `<canvas>` usually).
 
-**Special Properties**
+## Special Properties
+
 In addition to the standard element properties, `Canvallax.Image` elements also utilize these properties shown with the default properties:
 
 ```js
