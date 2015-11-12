@@ -29,9 +29,8 @@ Each Canvallax instance has the following methods:
 
 
 ## More
-Learn more about:
 
-- [Canvallax Options](#)
+- [Canvallax Options](https://github.com/shshaw/Canvallax.js/wiki/Canvallax-Options)
 - [Canvallax Elements](#)
   - [Canvallax.Image](#)
   - [Canvallax.Circle](#)
