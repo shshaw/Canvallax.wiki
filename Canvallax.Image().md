@@ -27,3 +27,12 @@ In addition to the standard element properties, `Canvallax.Image` elements also 
   });
 
 ```
+
+The default element properties of `fill`, `stroke` and `lineWidth` do not have any effect on `Canvallax.Image` elements.
+
+`Canvallax.Image` elements can also be created using a string or a node as the only parameter:
+
+```js
+  Canvallax.Image(document.querySelector('img.to-canvas');
+  Canvallax.Image('image.png');
+```
