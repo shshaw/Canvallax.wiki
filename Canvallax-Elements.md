@@ -87,7 +87,7 @@ All Canvallax elements have these properties, with the default values shown:
     // Arguments: (C.context,C) where C is the Canvallax instance that the element is being rendered on.
     // Callback function triggered after the element is rendered.
     
-    init: noop
+    init: noop,
     // (Function)
     // Callback function triggered when the element is first created. 
     // Receives all arguments passed to the element's creation function.
@@ -100,3 +100,8 @@ All Canvallax elements have these properties, with the default values shown:
   });
   
 ```
+
+## Methods
+
+- `.clone(properties)` Create a copy of an element, optionally with new properties added.
+- `.getTransformPoint()` gets the point relative to the element's `transformOrigin`. This is called on element render to ensure `rotation` and `scale` happen at the right point. The return value is cached unless relevant properties change.
