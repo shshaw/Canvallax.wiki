@@ -9,7 +9,7 @@ In addition to the [standard element properties](https://github.com/shshaw/Canva
     
     sides: 6,
     // (Number)
-    // URL of the image to be rendered. Not necessary if an image node is provided
+    // Number of the polygon's sides. `3` is a triangle, `4` is a square, etc.
     
     size: 20
     // (Number)
