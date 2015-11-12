@@ -1,0 +1,28 @@
+Draw an image from a URL or Node (`<img>` or `<canvas>` usually).
+
+**Special Properties**
+In addition to the standard element properties, `Canvallax.Image` elements also utilize these properties shown with the default properties:
+
+```js
+
+  Canvallax.Image({
+    
+    src: null,
+    // (String)
+    // URL of the image to be rendered. Not necessary if an image node is provided
+    
+    image: null,
+    // (Node)
+    // Image node to be drawn on the canvas. If not provided, a new Image node will be created.
+    
+    width: null,
+    // (Number)
+    // Width to render the image. Will be set to the `src` image's width if not provided.
+    
+    height: null
+    // (Number)
+    // Height to render the image. Will be set to the `src` image's height if not provided.
+    
+  });
+
+```
