@@ -47,11 +47,11 @@ Each Canvallax instance has the following methods:
 
 - `add(element,...)`: Add an element or array of elements to the Canvallax instance
 - `remove(element)`: Remove an element from the Canvallax instance
-- `render()`: Clears canvas and renders all elements
+- `render()`: Clears canvas and renders all elements. This is called every `requestAnimationFrame` when the Canvallax instance is animating.
 - `resize(width,height)`: Set canvas width and height
-- `resizeFullscreen()`: Set canvas to full window width & height
+- `resizeFullscreen()`: Set canvas to full window width & height, perfect for backgrounds.
 - `play()`: Render Canvallax elements every `requestAnimationFrame`
-- `pause()` or `stop()`: Stop Canvallax rendering
+- `pause()`: Stop Canvallax rendering
 
 
 ## Utilities
