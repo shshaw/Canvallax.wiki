@@ -1,7 +1,7 @@
-Draw a circle.
+Create a new Circle element to be drawn on a Canvallax Instance.
 
 ## Special Properties
-In addition to the standard element properties, `Canvallax.Circle` elements also utilize these properties shown with the default properties:
+In addition to the [standard element properties](https://github.com/shshaw/Canvallax.js/wiki/Canvallax-Elements), `Canvallax.Circle` elements also utilize these properties, shown with the default properties:
 
 ```js
 
