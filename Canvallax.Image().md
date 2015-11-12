@@ -32,6 +32,6 @@ The default element properties of `fill`, `stroke` and `lineWidth` do not have a
 `Canvallax.Image` elements can also be created using a string or a node as the only parameter:
 
 ```js
-  Canvallax.Image(document.querySelector('img.to-canvas');
+  Canvallax.Image(document.getElementById('#my-image');
   Canvallax.Image('image.png');
 ```
