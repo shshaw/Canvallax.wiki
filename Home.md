@@ -16,13 +16,9 @@ The Canvallax library is primarily meant to help with managing individual elemen
 
 ## Examples
 
-- [Basic Example](http://codepen.io/shshaw/pen/EVdzLV)
-- [With Content](http://codepen.io/shshaw/pen/ojQvyB)
-- [Header Image Slice](http://codepen.io/shshaw/pen/bVQROG)
-- [Parallax Sky Background](http://codepen.io/shshaw/pen/ZbExyV)
-- [Falling Hexagon Mask](http://codepen.io/shshaw/pen/dYdvww)
-- [transformOrigin](http://codepen.io/shshaw/pen/LpMbvZ)
+[![Starfield](http://brokensquare.com/Code/Canvallax.js/img/starfield.gif)](http://codepen.io/shshaw/pen/EVdzLV) [![Header Image Slice](http://brokensquare.com/Code/Canvallax.js/img/header-slice.gif)](http://codepen.io/shshaw/pen/bVQROG) [![Parallax Sky Background](http://brokensquare.com/Code/Canvallax.js/img/sky.gif)](http://codepen.io/shshaw/pen/ZbExyV) [![Falling Hexagon Mask](http://brokensquare.com/Code/Canvallax.js/img/hexagons.gif)](http://codepen.io/shshaw/pen/dYdvww) [![transformOrigin](http://brokensquare.com/Code/Canvallax.js/img/transform-origin.gif)](http://codepen.io/shshaw/pen/LpMbvZ)
 
+View the [CodePen collection of Canvallax demos](http://codepen.io/collection/DrxbPo/)
 
 ## Basic Usage
 
